@@ -20,7 +20,7 @@
 ## > whoami
 
 ```yaml
-name..        : Jaherun Hasan Rimon
+name        : Jaherun Hasan Rimon
 role        : Aspiring ML Engineer & Data Science Builder
 location    : Dhaka, Bangladesh 🇧🇩
 focus       : Machine Learning · Data Science · AI Agents
