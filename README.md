@@ -27,7 +27,7 @@ focus       : Machine Learning · Data Science · AI Agents
 status      : Open to collaboration & learning opportunities
 passion     : Taking on challenges and pushing to the next level
 superpower  : Turning messy data into actionable insights
-fun_fact    : I overthink everything — and somehow it works out 🤔
+fun_fact    : Always curious, always learning, always building
 ```
 
 ---
