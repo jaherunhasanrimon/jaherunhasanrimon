@@ -102,7 +102,7 @@ fun_fact    : Always curious, always learning, always building
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contribution Snake.
 
 <div align="center">
 
